@@ -11,323 +11,94 @@
         gtag('js', new Date());
         gtag('config', 'G-ZEBCSD41S9');
     </script>
-    <title>Krithika Ganapathy | Researcher</title>
+    <script>document.documentElement.classList.add('js');</script>
+    <title>Krithika’s World | Krithika Ganapathy, Data Scientist</title>
+    <meta name="description" content="Enter Krithika Ganapathy's world: a galaxy of her work in data science, experimentation, machine learning, research and community at Sky, LSE and beyond.">
+    <meta property="og:title" content="Krithika’s World | Krithika Ganapathy, Data Scientist">
+    <meta property="og:description" content="Enter Krithika Ganapathy's world: a galaxy of her work in data science, experimentation, machine learning, research and community at Sky, LSE and beyond.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://api.fontshare.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-grotesk@500&f[]=switzer@400,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="mystylesheet.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&display=swap" rel="stylesheet">
+    <script>
+        /* The old single page used these anchors; send any saved link to its new page. */
+        (function () {
+            var moved = { "#technical": "work.html", "#creative": "research.html#journalism", "#interpretive": "research.html", "#about": "about.html", "#contact": "about.html#contact" };
+            if (moved[location.hash]) { location.replace(moved[location.hash]); return; }
+            /* A link or the back button to #galaxy goes straight to the sky; the KG mark and a fresh visit show the entry screen. */
+            if (location.hash === "#galaxy") document.documentElement.classList.add("entered");
+        })();
+    </script>
 </head>
-<body>
+<body class="page-galaxy">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <canvas id="sky" class="sky" aria-hidden="true"></canvas>
+    <div class="intro" id="intro">
+        <div class="intro__inner">
+            <h1 class="intro__who">Krithika Ganapathy<span>Data Science &amp; Analytics, London</span></h1>
+            <a class="intro__enter" id="enter" href="#galaxy">Enter Krithika’s World</a>
+            <p class="intro__alt"><a class="text-link" href="work.html">Skip to the work</a><a class="text-link" href="pdfs/Krithika-Ganapathy-CV.pdf" download>Download CV</a></p>
+        </div>
+    </div>
 
     <header>
-        <nav>
-            <div class="logo"><a href="#about">KG.</a></div>
-            <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
-                <img src="https://img.icons8.com/?size=100&id=3096&format=png&color=000000" alt="" class="nav-toggle-icon">
-            </button>
+        <nav aria-label="Main">
+            <div class="logo"><a href="index.html" aria-label="Krithika Ganapathy, the map">KG.</a></div>
+            <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">Menu</button>
             <ul class="nav-links" id="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#technical">Technical</a></li>
-                <li><a href="#creative">Creative</a></li>
-                <li><a href="#interpretive">Interpretive</a></li>
-                <li><a href="#contact" class="btn-nav">Get in touch</a></li>
+                <li><a href="work.html">Work</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="research.html">Beyond the data</a></li>
+                <li><a href="about.html">About and contact</a></li>
+                <li><a href="pdfs/Krithika-Ganapathy-CV.pdf" class="btn btn--quiet" download>Download CV</a></li>
             </ul>
         </nav>
     </header>
 
-    <section id="about" class="hero-section">
-        <div class="container hero-content">
-            <h1>Krithika Ganapathy</h1>
-            <h2>Researcher at the intersection of AI, Data &amp; Society</h2>
-            
-            <p class="hero-bio">
-                I hold a Bachelor’s in Computer Science and Engineering from Anna University and recently completed an MSc in Media &amp; Communications (Data &amp; Society) at LSE with Distinction. I currently work as a Data &amp; Analytics Graduate at Sky in London. My research agenda centers on how AI systems mediate human experience, spanning computational methods, HCI, and critical data studies, with a focus on privacy, trust, and institutional power.
-            </p>
-            
-            <div class="interests-container">
-                <span class="tag-interest">AI systems technical design</span>
-                <span class="tag-interest">Human-AI interaction</span>
-                <span class="tag-interest">HCI</span>
-                <span class="tag-interest">Commercialization</span>
-                <span class="tag-interest">Trust &amp; Privacy</span>
+    <main id="main">
+        <section id="galaxy" class="galaxy" aria-labelledby="galaxy-title">
+            <h2 id="galaxy-title" class="visually-hidden" tabindex="-1">Krithika’s World: a galaxy of her work</h2>
+            <div id="galaxy-stage" class="galaxy__stage">
+                <noscript><p class="plot-fallback">The galaxy needs JavaScript. Everything in it is written out on the <a href="work.html">work</a>, <a href="experience.html">experience</a>, <a href="research.html">research</a> and <a href="about.html">about</a> pages.</p></noscript>
             </div>
-            
-            <p class="hero-footer">
-                Building computational media research that bridges system design, human experience, and public impact.
-            </p>
-        </div>
-    </section>
-
-    <section id="technical" class="section-pad">
-        <div class="container">
-            <h2 class="section-title">Technical Work</h2>
-            
-            <div class="card">
-                <div class="card-header">
-                    <h3>Experimentation Analyst (Data &amp; Analytics)</h3>
-                    <span class="tag tag-technical">Technical</span>
-                </div>
-            
-                <p class="meta">Sky · Present</p>
-            
-                <p>
-                    Built a data-validation pipeline across two Sky analytics platforms to improve the reliability of digital
-                    marketing metrics. Migrated legacy Excel workflows into an Airtable dashboard for
-                    real-time test visibility. Partnering with Meta to apply advanced ad analytics for consumer insights, and
-                    designing 2026 experimentation strategies to maximise ROI.
-                </p>
+            <div class="hud hud--top">
+                <div class="plot-legend" id="hud-constellations" role="group" aria-label="Fly to a constellation"></div>
+                <button class="legend-item bridge-toggle" type="button" id="bridge-toggle" aria-pressed="false">Transferable skills</button>
             </div>
-
-            <div class="card">
-                <div class="card-header">
-                    <h3>Undergrad Thesis: Multimodal AI Education</h3>
-                    <div>
-                        <span class="tag tag-technical">Technical</span>
-                        <span class="tag tag-creative">Creative</span>
-                    </div>
-                </div>
-            
-                <p class="meta">Anna University · 2024</p>
-            
-                <p>
-                    Trained a model to turn text prompts into Khan Academy-style educational videos using a novel multimodal
-                    architecture. Developed a workflow where a model translates problem descriptions into animation scripts and
-                    narration. Used a curated synthetic dataset to train the model through SFT and DPO, improving the reliability 
-                    of code generation and explanatory narration.
-                </p>
-            
-                <div class="video-container">
-                    <video class="project-video" width="100%" controls>
-                        <source src="videos/tavgen-video.mp4" type="video/mp4">
-                        Your browser does not support the video tag.
-                    </video>
-                </div>
+            <div class="hud hud--tools">
+                <button class="tool" type="button" id="list-toggle" aria-pressed="false">List view</button>
+                <button class="tool tool--zoom" type="button" id="zoom-in" aria-label="Zoom in">+</button>
+                <button class="tool tool--zoom" type="button" id="zoom-out" aria-label="Zoom out">&minus;</button>
+                <button class="tool" type="button" id="zoom-reset">Whole galaxy</button>
             </div>
-
-            <div class="card">
-                <div class="card-header">
-                    <h3>Research Assistant: Distributed Systems Survey</h3>
-                    <span class="tag tag-technical">Technical</span>
-                </div>
-            
-                <p class="meta">Anna University · 2023–2024</p>
-            
-                <p>
-                    First author on “A Survey on the Evolution of Distributed Computing Techniques,” presented at the
-                    International Conference on Future Technology Advancement (2024). Conducted literature synthesis on
-                    client–server models, CORBA, Java RMI, and Microsoft DCOM, with a focus on consensus, consistency,
-                    and fault tolerance.
-                </p>
+            <div class="hud hud--caption">
+                <p class="galaxy-status" id="galaxy-status" role="status"></p>
+                <p class="plot-caption">The constellations are my own grouping of the work, drawn from my CV, not a computed clustering. Bright stars are roles and projects; faint stars are methods and tools. Dashed lines are transferable skills: one method used in different kinds of work.</p>
             </div>
-            
-        </div>
-    </section>
-
-    <section id="creative" class="section-pad">
-        <div class="container">
-            <h2 class="section-title">Creative Work</h2>
-
-            <div class="card-grid">
-                <div class="card">
-                    <div class="card-header">
-                        <h3>The Hindu</h3>
-                        <span class="tag tag-creative">Creative</span>
-                    </div>
-                    <p class="meta">Data Journalism Intern · 2023</p>
-                    <p>Developed data-driven stories analyzing social and policy issues. Designed interactive visualisations in Tableau and Flourish to translate raw data into clear insights for public engagement.</p>
-                
-                    <a href="https://www.thehindu.com/profile/author/krithika--ganapathy-19922/" class="btn-text" target="_blank">Author page &rarr;</a>
-                    <div style="margin-top:15px;">
-                        <a href="pdfs/hindu-chandrayaan3.pdf" class="btn-text" target="_blank">Chandrayaan-3 Analysis (PDF) &rarr;</a><br>
-                        <a href="pdfs/hindu-jk-peace.pdf" class="btn-text" target="_blank">J&K Peace Claims (PDF) &rarr;</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-header">
-                        <h3>The Times of India</h3>
-                        <span class="tag tag-creative">Creative</span>
-                    </div>
-                    <p class="meta">City &amp; Reporting Intern · 2023</p>
-                    <p>Investigated civic and political issues through field reporting. Led an investigative story on a US-based crime case and published features on international adoption and gap year culture.</p>
-                
-                    <a href="https://timesofindia.indiatimes.com/toireporter/author-Krithika-Ganapathy-479260054,filterby-3.cms" class="btn-text" target="_blank">Author page &rarr;</a>
-                    <div style="margin-top:15px;">
-                        <a href="pdfs/toi-two-worlds.pdf" class="btn-text" target="_blank">Adoption Crime Story (PDF) &rarr;</a><br>
-                        <a href="pdfs/toi-gap-year.pdf" class="btn-text" target="_blank">India's Gap Year Culture (PDF) &rarr;</a>
-                    </div>
-                </div>
+            <aside id="inspector" class="inspector" tabindex="-1" aria-labelledby="inspector-title" hidden>
+                <button class="tool inspector__close" type="button" id="inspector-close">Close</button>
+                <div id="inspector-body"></div>
+            </aside>
+            <div class="galaxy-list plot-table" id="galaxy-list" tabindex="0" role="region" aria-label="Everything in the galaxy, as a table" hidden>
+                <p class="plot-caption">Every star in the galaxy. The constellations are my own grouping of the work, drawn from my CV, not a computed clustering.</p>
+                <table>
+                    <thead>
+                        <tr><th scope="col">Work</th><th scope="col">Constellations</th><th scope="col">When</th><th scope="col">Methods and tools</th></tr>
+                    </thead>
+                    <tbody id="map-table-body"></tbody>
+                </table>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <section id="interpretive" class="section-pad">
-        <div class="container">
-            <h2 class="section-title">Interpretive Work</h2>
-
-            <div class="card">
-                <div class="card-header">
-                    <h3>Master’s Thesis: Navigating Algorithmic Hiring</h3>
-                    <span class="tag tag-interpretive">Interpretive</span>
-                </div>
-            
-                <p class="meta">MSc Research · LSE Media &amp; Communications</p>
-            
-                    <p>
-                        A qualitative study of how recent graduates in the UK navigate algorithmic hiring platforms (LinkedIn, ATS).
-                        Using reflexive thematic analysis, I examine how people form theories of system behavior, adapt their
-                        self-presentation, and negotiate the privacy costs involved.
-                    </p>
-            
-                <div class="interactive-grid-placeholder thesis-themes">
-                    <div class="grid-item" data-theme="legibility">
-                        <h4>Algorithmic Legibility</h4>
-                        <p>Co-authoring with AI to "speak the system's language."</p>
-                    </div>
-                    <div class="grid-item" data-theme="employability">
-                        <h4>Performing Employability</h4>
-                        <p>Hacking keywords to appear hireable to machines.</p>
-                    </div>
-                    <div class="grid-item" data-theme="networked">
-                        <h4>Networked Advantage</h4>
-                        <p>Elite brands and forced networking as optimisation.</p>
-                    </div>
-                    <div class="grid-item" data-theme="boundaries">
-                        <h4>Data Boundaries</h4>
-                        <p>The ethical trade-offs of feeding platforms data.</p>
-                    </div>
-                </div>
-            
-                <div id="theme-detail" class="theme-detail">
-                    </div>
-            
-                <div class="card-actions" style="margin-top:20px;">
-                    <a href="pdfs/LSE-Master's-Dissertation.pdf" class="btn btn-secondary" target="_blank">Read Full Thesis (PDF)</a>
-                </div>
-            </div>
-            
-
-            <div class="card-grid">
-                <div class="card">
-                    <div class="card-header">
-                        <h3>GenAI for Learning</h3>
-                        <span class="tag tag-interpretive">Interpretive</span>
-                    </div>
-                    <p class="meta">LSE Changemakers 2024–25</p>
-                    <p>Investigating students’ use of generative AI. Conducted mixed-methods analysis to identify patterns in trust, perceived risks, and “folk theories” of GenAI tools. Co-authored and presented the LSE Changemakers poster, sharing findings with LSE stakeholders to inform AI-in-education policy discussions and the Claude access partnership.</p>
-                    <a href="https://info.lse.ac.uk/current-students/skills-and-opportunities/assets/documents/Change-makers/research-archive/2024-25/31-POSTER-2024-25-GenAI-use-1.pdf" class="btn-text" target="_blank">View Poster (PDF) &rarr;</a>
-                </div>
-                
-                <div class="card">
-                    <div class="card-header">
-                        <h3>LSE Data &amp; Society Essays</h3>
-                        <span class="tag tag-interpretive">Interpretive</span>
-                    </div>
-                    <p>Critical analysis of technology systems:</p>
-                    <a href="pdfs/MSc-EU-AI-Act.pdf" class="btn-text" target="_blank">EU AI Act Analysis (PDF) &rarr;</a><br>
-                    <a href="pdfs/MSc-Smart-Borders-Reimagined-with-Blockchain-Technology.pdf" class="btn-text" target="_blank">Smart Borders & Blockchain (PDF) &rarr;</a>
-                    <a href="pdfs/MSc-Analysis-of-Applicant-Tracking-Systems.pdf" class="btn-text" target="_blank">Analysis of ATS (PDF) &rarr;</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="section-pad contact-section">
-        <div class="container">
-            <h2 class="section-title">Let's Connect</h2>
-            <p>I'm open to research collaborations in computational media, AI safety, and sociotechnical systems.</p>
-            <div style="margin-top: 30px;">
-                <a href="mailto:krithikapriya100@gmail.com" class="btn btn-primary">Email Me</a>
-                <a href="https://www.linkedin.com/in/krithikaganapathy/" class="btn btn-secondary" target="_blank">LinkedIn</a>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Krithika Ganapathy.</p>
-    </footer>
-
-    <script>
-        (function() {
-          const themeData = {
-            legibility: {
-              title: "Designing for Algorithmic Legibility",
-              overview: `Graduates don’t experience AI and ATS as neutral tools. They build informal theories of how these systems work and then write for them.`,
-              quotes: [
-                `“I will write the narrative... Everything is typed, it's just that instead of me phrasing the lines, [AI] does the phrasing...” – <em>Taylor</em>`,
-                `“It's a flawed system, but I don't know if I think it might be the most viable system at this point.” – <em>Olivia</em>`
-              ]
-            },
-            employability: {
-              title: "Performing Employability",
-              overview: `Employability becomes an ongoing performance. Participants rewrite experiences and time their activity so ranking systems see them as the “right” candidate.`,
-              quotes: [
-                `“LinkedIn you kind of wanna make yourself sound so prepared even if like you maybe you did something that it's quite easy...” – <em>Camille</em>`,
-                `“If you apply by the deadline, they will not review your application because you're too late.” – <em>Chloe</em>`
-              ]
-            },
-            networked: {
-              title: "Networked Advantage",
-              overview: `Elite university brands open doors, while networking feels instrumental—something done to unlock opportunities rather than build relationships.`,
-              quotes: [
-                `“The brand name itself, definitely. People are like, Oh my gosh, you must know your stuff so well.” – <em>Sofia</em>`,
-                `“Most of the matches I don't give a .... I just wanted to have a job. So it's more like a force.” – <em>Emily</em>`
-              ]
-            },
-            boundaries: {
-              title: "Data Boundaries & Hidden Labour",
-              overview: `Participants accept data extraction as the price of access, but distinguish between “acceptable” and “too intimate” data.`,
-              quotes: [
-                `“The people sitting in the library right now are not studying, they're applying for jobs... our course hasn't even started.” – <em>Lily</em>`,
-                `“I am OK with you using my data, I just can't give financial data, so I think that's where I draw the line.” – <em>Lily</em>`
-              ]
-            }
-          };
-      
-          const tiles = document.querySelectorAll(".thesis-themes .grid-item");
-          const detail = document.getElementById("theme-detail");
-      
-          function renderTheme(key) {
-            const data = themeData[key];
-            if (!data || !detail) return;
-      
-            detail.innerHTML = `
-              <h4>${data.title}</h4>
-              <p>${data.overview}</p>
-              ${data.quotes.map(q => `<blockquote>${q}</blockquote>`).join("")}
-            `;
-          }
-      
-          tiles.forEach(tile => {
-            tile.addEventListener("click", () => {
-              tiles.forEach(t => t.classList.remove("active"));
-              tile.classList.add("active");
-              const key = tile.dataset.theme;
-              renderTheme(key);
-            });
-          });
-      
-        if (detail) {
-          detail.innerHTML = `<p style="text-align:center; color: #666;"><em>Select a theme above to explore the findings.</em></p>`;
-        }
-
-        const navToggle = document.querySelector(".nav-toggle");
-        const navLinks = document.getElementById("nav-links");
-
-        if (navToggle && navLinks) {
-          navToggle.addEventListener("click", () => {
-            const isOpen = navLinks.classList.toggle("is-open");
-            navToggle.classList.toggle("is-open", isOpen);
-            navToggle.setAttribute("aria-expanded", String(isOpen));
-          });
-
-          navLinks.addEventListener("click", event => {
-            if (event.target.tagName === "A") {
-              navLinks.classList.remove("is-open");
-              navToggle.classList.remove("is-open");
-              navToggle.setAttribute("aria-expanded", "false");
-            }
-          });
-        }
-      })();
-    </script>
+    <script src="js/universe-data.js"></script>
+    <script src="vendor/d3-subset.min.js"></script>
+    <script src="js/universe.js"></script>
+    <script src="js/galaxy.js"></script>
+    <script src="js/site.js"></script>
 </body>
 </html>
